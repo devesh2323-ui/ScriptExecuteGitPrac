@@ -2,6 +2,7 @@ import { test } from '@playwright/test';
 
 test('Devesh Details', async ({ page }) => {
   console.log("My name is Devesh");
-  console.log("My father name is xyz");
+
+  console.log("My Father name is Anil Awasthi");
   
 });
